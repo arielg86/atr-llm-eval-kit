@@ -1,0 +1,9 @@
+[project]
+name = "atr-llm-eval-kit"
+version = "0.1.0"
+description = "LLM code evaluation, HITL gating, static risk audit, and SQLite WAL File Integrity Monitoring."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
